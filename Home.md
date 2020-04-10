@@ -5,3 +5,5 @@ ToDo:
 * GURPS inspired system for attributes and fights
 * Characters (npc and pc)
 * Quests system
+* Time change system (day/night)
+* Weather system
